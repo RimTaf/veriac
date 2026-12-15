@@ -1,0 +1,7 @@
+doc_id,title,publisher,publication_date,url,licence,redistributable,sha256,notes
+nemotron35_transcribe,NVIDIA Nemotron 3.5 Transcribe Technical Report,NVIDIA,2026-10-28,https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Transcribe-Technical-Report.pdf,see NVIDIA site,no,8ff2bad60f5deb87966e90602c19c3b1681acf1ebd4b19ab866bf3e44792fda7,speech model 1; model weights under OpenMDW-1.1
+hy_asr3,Hy ASR 3.0 Technical Report,Tencent Hunyuan,2026-11-11,https://arxiv.org/abs/2611.14908,arXiv non-exclusive,no,d948776241327edbb952fa9b709a49b2d350ebc9fbd5c7c428eb6d39453dfb1b,speech model 2
+qwen3_asr,Qwen3-ASR Technical Report,Qwen team,2026-01-29,https://arxiv.org/abs/2601.21337,CC BY 4.0,yes,a3978e38b7825f22f408992cde49dd2970f2e5a56a454753ba7f380e6be7721e,speech model 3; model weights under Apache 2.0
+granite_docling_v2,Granite Docling V2 Technical Report,IBM,2026-11-27,https://arxiv.org/abs/2611.37727,CC BY 4.0,yes,b83454ab51da2d2e0cd43d2fc65f87419398bde33055c0db238fd084b3f8fa76,tables and charts
+embeddinggemma2,EmbeddingGemma 2 Technical Report,Google DeepMind,2026-10-27,https://arxiv.org/abs/2610.37364,CC BY 4.0,yes,4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20,embedding model used in VeriAc
+scanned_table_test,Scanned table test page,Rim Tafech,2026-12-15,local,own work,yes,7e849bee18e2733bd9d8a9d14a3e6876707f308ac7d191669651296f5bbf24fc,OCR test made from granite_docling_v2
